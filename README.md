@@ -1,16 +1,20 @@
-# envirotech
+# Envirotech ERP Flutter Client
 
-A new Flutter project.
+A Flutter and Firebase implementation of Envirotech ERP, with shared Excel and PDF services and Firebase Hosting configuration.
 
-## Getting Started
+## Run locally
 
-This project is a starting point for a Flutter application.
+Features that use Firebase require a Firebase project and its application configuration.
 
-A few resources to get you started if this is your first Flutter project:
+With Flutter installed and a device or emulator available, run the following from the repository root.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```shell
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project files
+
+- [`lib`](lib)
+- [`firestore.rules`](firestore.rules)
+- [`firebase.json`](firebase.json)
